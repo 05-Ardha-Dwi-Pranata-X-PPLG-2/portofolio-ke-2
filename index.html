@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ardha Dwi Pranata | Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background: rgb(100, 27, 27);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-gray-800 shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-red-600">Ardha<span class="text-gray-800"></span></a>
+            
+            <div class="hidden md:flex space-x-8 text-gray-300 font-medium">
+                <a href="#home" class="hover:text-red-400 transition">Home</a>
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+            
+            <a href="#contact" 
+               class="bg-red-600 text-white px-5 py-2 rounded-full hover:bg-red-700 transition">
+                Hire Me
+            </a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-bg text-white py-24">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight">
+                    Hi, I'm <span class="text-yellow-300">Ardha Dwi Pranata</span>
+                </h1>
+                <p class="text-xl text-red-100">
+                    15 tahun • Aspiring Software Engineer dari South Tangerang
+                </p>
+                <p class="text-lg text-blue-100 max-w-lg">
+                    Saya seorang siswa yang sangat antusias dengan teknologi dan coding. 
+                    Saya suka bereksperimen dengan berbagai tools dan ingin menjadi software engineer profesional.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#projects" 
+                       class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+                        Lihat Projects
+                    </a>
+                    <a href="#contact" 
+                       class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+            
+            <div class="flex justify-center">
+                <div class="relative">
+                    <img src="DSC00099---Copy-jpg-1768387003522.jpg" 
+                         alt="Ardha Dwi Pranata"
+                         class="w-80 h-80 object-cover rounded-3xl shadow-2xl border-8 border-white/30">
+                    <div class="absolute -bottom-4 -right-4 bg-yellow-300 text-black-900 px-6 py-2 rounded-2xl font-bold shadow-xl">
+                        15 Tahun
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Siapa saya?</h3>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        Halo! Nama saya Ardha Dwi Pranata. Saya lahir di Pamulang, 27 Oktober 2010. 
+                        Saat ini saya masih duduk di bangku sekolah dan sangat tertarik dengan dunia teknologi.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed text-lg mt-4">
+                        Saya selalu penasaran bagaimana sebuah sistem bekerja dan senang mencoba hal-hal baru 
+                        di bidang teknologi.
+                    </p>
+                </div>
+                <div class="bg-gray-100 p-8 rounded-3xl">
+                    <h3 class="text-xl font-semibold mb-6">Informasi Dasar</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-map-marker-alt text-red-600 text-xl"></i>
+                            <div>
+                                <p class="font-medium">Lokasi</p>
+                                <p class="text-gray-600">Pamulang, South Tangerang</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-birthday-cake text-red-600 text-xl"></i>
+                            <div>
+                                <p class="font-medium">Tanggal Lahir</p>
+                                <p class="text-gray-600">27 Oktober 2010</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-graduation-cap text-red-600 text-xl"></i>
+                            <div>
+                                <p class="font-medium">Pendidikan</p>
+                                <p class="text-gray-600">Siswa SMK Letris Pamulang 2 (PPLG 2)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl card-hover text-center">
+                    <i class="fab fa-html5 text-5xl text-orange-500 mb-4"></i>
+                    <h4 class="font-semibold">HTML</h4>
+                </div>
+                <div class="bg-white p-6 rounded-2xl card-hover text-center">
+                    <i class="fab fa-css3-alt text-5xl text-blue-500 mb-4"></i>
+                    <h4 class="font-semibold">CSS</h4>
+                </div>
+                <div class="bg-white p-6 rounded-2xl card-hover text-center">
+                    <i class="fab fa-python text-5xl text-blue-600 mb-4"></i>
+                    <h4 class="font-semibold">Python</h4>
+                </div>
+                <div class="bg-white p-6 rounded-2xl card-hover text-center">
+                    <i class="fab fa-github text-5xl text-gray-800 mb-4"></i>
+                    <h4 class="font-semibold">Git & GitHub</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<section id="projects" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Projects</h2>
+        
+        <div class="flex justify-center gap-8 flex-wrap">
+            
+            <div class="bg-white border border-gray-200 rounded-3xl overflow-hidden card-hover w-full md:w-96">
+                <img src="w3schools.png" 
+                     alt="Portfolio Website"
+                     class="w-full h-52 object-cover">
+                <div class="p-6">
+                    <h4 class="font-bold text-xl mb-2">w3schools KW</h4>
+                    <p class="text-gray-600 mb-4">Saya membuat atau menyalin website seperti w3schools dan sedikit modifikasi</p>
+                    
+                    <div class="flex gap-3 mt-4">
+                        <a href=" https://05-ardha-dwi-pranata-x-pplg-2.github.io/w3school-versi-kw/" target="_blank"
+                           class="flex-1 bg-red-600 text-white text-center py-2.5 rounded-xl font-medium hover:bg-red-700 transition">
+                             Link web
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-3xl overflow-hidden card-hover w-full md:w-96">
+                <img src="Screenshot 2026-05-27 202745.png" 
+                     alt="To-Do List App"
+                     class="w-full h-52 object-cover">
+                <div class="p-6">
+                    <h4 class="font-bold text-xl mb-2">Project portofolio ke 1</h4>
+                    <p class="text-gray-600 mb-4">ini adalah project portofolio saya yang pertama</p>
+                    
+                    <div class="flex gap-3 mt-4">
+                        <a href="https://05-ardha-dwi-pranata-x-pplg-2.github.io/porto/" target="_blank"
+                           class="flex-1 bg-red-600 text-white text-center py-2.5 rounded-xl font-medium hover:bg-red-700 transition">
+                            Link Web Portofolio
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Get In Touch</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <i class="fas fa-map-marker-alt text-4xl mb-4 text-red-400"></i>
+                    <h4 class="font-semibold mb-2">Alamat</h4>
+                    <p class="text-gray-400">Pamulang, South Tangerang</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-envelope text-4xl mb-4 text-red-400"></i>
+                    <h4 class="font-semibold mb-2">Email</h4>
+                    <p class="text-gray-400">ardhadwipranata@gmail.com</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-phone text-4xl mb-4 text-red-400"></i>
+                    <h4 class="font-semibold mb-2">Telepon</h4>
+                    <p class="text-gray-400">+62 851-1702-7106</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                <p class="text-lg mb-6">Follow Me</p>
+                <div class="flex justify-center gap-8 text-3xl">
+                    <a href="https://github.com/05-Ardha-Dwi-Pranata-X-PPLG-2" target="_blank" class="hover:text-blue-400 transition">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.instagram.com/arda.d.p" target="_blank" class="hover:text-pink-400 transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/6281384511536" target="_blank" class="hover:text-green-400 transition">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-gray-400 py-8 text-center">
+        <p>&copy; 2026 Ardha Dwi Pranata. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
